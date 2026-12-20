@@ -1,0 +1,10 @@
+claim_id,claimant,class_claimed,currency,principal,interest_claimed,interest_rate,interest_from,filed_date,documents,related_party,invoice_refs,evidence_beyond_books,debt_date
+C01,State Bank of Bharat,financial,INR,500000000,62000000,0.11,2025-04-01,2026-07-10,6,no,,,
+C02,Horizon Finance Ltd,financial,INR,200000000,30000000,0.12,2025-10-01,2026-07-12,4,no,,,
+C03,Promoter Holdings Pvt Ltd,financial,INR,80000000,0,,,2026-07-14,2,yes,,,
+C04,Acme Steels Pvt Ltd,operational,INR,12000000,0,,,2026-07-15,3,no,INV-1;INV-2;INV-3,,
+C05,Acme Steel Private Limited,operational,INR,4000000,0,,,2026-07-20,1,no,INV-2,,
+C06,Global Tech GmbH,operational,EUR,150000,0,,,2026-07-18,2,no,GT-77,,
+C07,Plant Workers Union,workmen,INR,4500000,0,,,2026-07-21,0,no,,,
+C08,Fly-by-night Traders,other,INR,1000000,0,,,2026-07-22,1,no,FB-1,,
+C09,Late Logistics LLP,operational,INR,500000,0,,,2026-11-15,1,no,LL-9,,

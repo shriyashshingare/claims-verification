@@ -1,0 +1,32 @@
+# Jurisdiction rules. Amounts and thresholds change over time: confirm current values
+# before relying on them in a live matter.
+ibc:
+  label: "India: Insolvency and Bankruptcy Code, 2016 (CIRP)"
+  cutoff_name: "insolvency commencement date"
+  base_currency: INR
+  classes:
+    financial: "Financial creditor"
+    operational: "Operational creditor"
+    workmen: "Workmen / employees"
+    other: "Other creditor"
+  voting_classes: [financial]          # CoC voting share among admitted financial creditors
+  exclude_related_party_from_voting: true
+  late_claim_days: 90                  # claims filed beyond this many days of the cut-off are flagged
+  interest_after_cutoff: false
+
+chapter11:
+  label: "United States: Chapter 11 (11 U.S.C.)"
+  cutoff_name: "petition date"
+  base_currency: USD
+  classes:
+    secured: "Secured"
+    admin_503b9: "Administrative §503(b)(9)"
+    priority_wages: "Priority wages §507(a)(4)"
+    general_unsecured: "General unsecured"
+  priority_wage_cap: 17150             # per individual; adjusted periodically, so verify
+  priority_wage_window_days: 180
+  admin_503b9_window_days: 20
+  voting_classes: [secured, general_unsecured]
+  exclude_related_party_from_voting: false
+  late_claim_days: null                # bar date is set by the court; use --bar-date
+  interest_after_cutoff: false         # unmatured interest disallowed, §502(b)(2)
